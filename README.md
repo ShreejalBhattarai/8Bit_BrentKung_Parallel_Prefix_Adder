@@ -2,7 +2,7 @@
 
 ## Overview
 
-An 8-bit Brent–Kung parallel-prefix adder implemented at the transistor level using 90 nm CMOS technology. The project encompasses digital architecture design, CMOS standard-cell development, physical layout implementation, functional verification, and propagation delay characterization.
+An 8-bit Brent–Kung parallel-prefix adder implemented at the transistor level using 90 nm CMOS technology. The project encompasses digital architecture design, CMOS standard-cell development, physical layout implementation, functional verification, and propagation delay characterization. Note that we did not design for area, given the time commitment required to route the interconnects. That being said, the cell libraries themselves are compact, thus a good next step is to organize the cells in an efficient way.
 
 The design was developed using LTspice and Microwind as part of EE 4152: Introduction to VLSI Design at Texas State University.
 
