@@ -54,10 +54,10 @@ in LTspice and Microwind.
   </tr>
   <tr>
     <td>
-      <img width="100%" src="https://github.com/user-attachments/assets/fd9a64f0-d3fa-441f-acb3-b7c558a06bbf" />
+      <img width="100%" src="https://github.com/user-attachments/assets/b8086035-948a-465d-acc8-bce024a7605b" />
     </td>
     <td>
-      <img width="100%" src="https://github.com/user-attachments/assets/b8086035-948a-465d-acc8-bce024a7605b" />
+      <img width="100%" src="https://github.com/user-attachments/assets/fd9a64f0-d3fa-441f-acb3-b7c558a06bbf" />
     </td>
   </tr>
 </table>
@@ -108,7 +108,12 @@ measurements in both simulators.
 
 The maximum measured individual propagation delay was 198.75 ps in LTspice and 227 ps in Microwind under the selected full-carry testbench.
 
-Microwind reported approximately 98.95 µW of power consumption for the general functional verification test.
+Microwind reported the following power consumption for the two layout tests:
+
+| Test | Power |
+|---|---:|
+| Testbench 1: 69 + 67 | 98.95 µW |
+| Testbench 2: full-carry propagation | 0.128 mW |
 
 Differences between schematic-level and layout-level measurements may arise from physical parasitics, transistor model parameters, and simulation methods.
 
@@ -124,13 +129,13 @@ Differences between schematic-level and layout-level measurements may arise from
 
 ### LTspice
 
-Open the corresponding top-level schematic in the `ltspice/` directory with the required hierarchical cells and compatible transistor model files.
+The top-level schematic is `Final Layout/Adder_Schematic_All_Delays.asc`. The cell schematics it uses and the transistor model file `BSIM_90nm_L4.txt` are in `Schematic_Cells/`. Copy the top-level schematic into `Schematic_Cells/` so LTspice can find them, then open it. The LTspice symbol files (`.asy`) for the cells are not in this repository, so create a symbol for each cell schematic first.
 
 Run the transient simulation and inspect the SPICE Error Log for automated propagation delay measurements.
 
 ### Microwind
 
-Open the corresponding `.MSK` layout in Microwind with compatible 90 nm technology rules.
+Open a `.MSK` layout from `Final Layout/` in Microwind with compatible 90 nm technology rules.
 
 Run analog simulation and select A0 and the corresponding output to measure propagation delay.
 
