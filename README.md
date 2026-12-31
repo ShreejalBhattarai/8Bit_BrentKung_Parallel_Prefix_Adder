@@ -33,7 +33,7 @@ The Brent–Kung architecture reduces carry computation complexity from O(n) to 
 
 ## Physical Layout
 
-<img width="493" height="409" alt="image" src="https://github.com/user-attachments/assets/bfd57914-d6a0-4f0d-aa84-d4c7e8b50dd6" />
+<img width="100%" alt="Four-row physical layout of the 8-bit Brent–Kung adder" src="Final%20Layout/Brent_Kung_4L.png" />
 
 
 The physical implementation utilizes reusable CMOS standard cells, shared power rails, and multilayer metal interconnects.
